@@ -1,0 +1,15 @@
+{
+  "logo": {
+    "type": "file-raw",
+    "source": "./logos/orbit.txt",
+    "padding": {
+      "right": 3
+    }
+  },
+  "modules": [
+    "os",
+    "kernel",
+    "shell",
+    "terminal"
+  ]
+}
